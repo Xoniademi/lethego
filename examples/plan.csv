@@ -1,0 +1,4 @@
+run,scope,sink,pair,erase,keep,fresh
+drill-17,east,orders,1,test-red,test-blue,test-green
+drill-17,east,search,1,test-red,test-blue,test-green
+drill-17,west,orders,1,test-gold,test-grey,test-white
