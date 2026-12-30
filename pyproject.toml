@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xoniademi-lethego"
+version = "1.0.0"
+requires-python = ">=3.11"
+authors = [{name = "XoniAdemi"}]
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+lethego = "lethego:main"
+
+[tool.setuptools]
+py-modules = ["lethego"]
