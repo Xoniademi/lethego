@@ -1,0 +1,7 @@
+scope,sink,marker
+east,orders,test-red
+east,orders,test-blue
+east,search,test-red
+east,search,test-blue
+west,orders,test-gold
+west,orders,test-grey
